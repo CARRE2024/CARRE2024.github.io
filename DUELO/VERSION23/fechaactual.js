@@ -1,1 +1,1 @@
-const fecha = "Actualizado a 20 de Noviembre";
+const fecha = "Actualizado a 1 de Diciembre";
